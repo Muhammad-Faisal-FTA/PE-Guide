@@ -1,7 +1,6 @@
 .ipynb_checkpoints/
 __pycache__/
 *.swp
-.env
 .pylintrc
 *.egg-info/
 notebooks/.ipynb_checkpoints/
@@ -13,11 +12,11 @@ notebooks/local_notebooks/
 notebooks/.env
 pages/research/local_research/
 .DS_Store
-.vscode
 agent.toml
 content_suggestions/
 .claude/
 .qodo/
+Prompt-Engineering-Guide-notes/
 
 # app
 .next
@@ -26,4 +25,4 @@ prompts
 
 #mcp
 .mcp.json
-.env.local
+config.bat
